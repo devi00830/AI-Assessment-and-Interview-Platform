@@ -1,0 +1,1 @@
+from app.features.interviews.models.interview import Interview
